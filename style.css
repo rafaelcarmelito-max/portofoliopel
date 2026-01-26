@@ -538,3 +538,250 @@ body {
     grid-template-columns: 1fr;
   }
 }
+/* =========================
+   RESPONSIVE MOBILE VIEW
+   ========================= */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 20px;
+  }
+
+  header nav {
+    display: flex;
+    gap: 16px;
+  }
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 20px 60px;
+  }
+
+  .hero-left {
+    margin-bottom: 24px;
+  }
+
+  .profile-pic {
+    width: 130px;
+    height: 130px;
+  }
+
+  .hero-right {
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .desc {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* MOON */
+  .moon {
+    display: none;
+  }
+
+  /* EDUCATION */
+  .education-box {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* KARYA SECTION */
+  .karya-section {
+    padding: 60px 20px;
+  }
+
+  .karya-wrapper {
+    flex-direction: column;
+  }
+
+  .karya-moon {
+    display: none;
+  }
+
+  .karya-compact {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .karya-box {
+    height: 120px;
+  }
+
+  /* MODAL */
+  .modal-content {
+    width: 92%;
+    max-height: 90vh;
+  }
+
+  .modal-body {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .modal-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+  }
+
+  .modal-text {
+    text-align: center;
+  }
+
+  /* KONTAK */
+  .kontak-box {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .kontak-item {
+    justify-content: center;
+  }
+
+  /* BACKGROUND OBJECTS */
+  .planet,
+  .milkyway,
+  .galaxy-bg {
+    opacity: 0.35;
+    transform: scale(0.7);
+  }
+}
+/* =========================
+   RESPONSIVE MOBILE VIEW
+   ========================= */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 20px;
+  }
+
+  header nav {
+    display: flex;
+    gap: 16px;
+  }
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 20px 60px;
+  }
+
+  .hero-left {
+    margin-bottom: 24px;
+  }
+
+  .profile-pic {
+    width: 130px;
+    height: 130px;
+  }
+
+  .hero-right {
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .desc {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* MOON */
+  .moon {
+    display: none;
+  }
+
+  /* EDUCATION */
+  .education-box {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* KARYA SECTION */
+  .karya-section {
+    padding: 60px 20px;
+  }
+
+  .karya-wrapper {
+    flex-direction: column;
+  }
+
+  .karya-moon {
+    display: none;
+  }
+
+  .karya-compact {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .karya-box {
+    height: 120px;
+  }
+
+  /* MODAL */
+  .modal-content {
+    width: 92%;
+    max-height: 90vh;
+  }
+
+  .modal-body {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .modal-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+  }
+
+  .modal-text {
+    text-align: center;
+  }
+
+  /* KONTAK */
+  .kontak-box {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .kontak-item {
+    justify-content: center;
+  }
+
+  /* BACKGROUND OBJECTS */
+  .planet,
+  .milkyway,
+  .galaxy-bg {
+    opacity: 0.35;
+    transform: scale(0.7);
+  }
+}
+
+}
+
